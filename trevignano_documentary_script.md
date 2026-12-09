@@ -29,7 +29,7 @@ So what did the Church see in Trevignano that let it speak with such certainty? 
 
 The story begins in 2016, in Medjugorje, the Bosnian village where alleged apparitions have drawn pilgrims since 1981.
 
-Among the pilgrims that year was a businesswoman from Sicily who called herself Gisella Cardia. In a souvenir shop she bought a small statue of the Virgin Mary, the kind sold by the thousand, and brought it home to Italy.
+Among the pilgrims that year was a businesswoman from Sicily who called herself Gisella Cardia. There she bought a small statue of the Virgin Mary, one of countless devotional statues pilgrims carry home, and brought it back to Italy.
 
 She and her husband, Gianni, then settled in Trevignano Romano. By her own account, she had "left everything" from her former life behind: her career and her old identity.
 
@@ -199,17 +199,17 @@ There is also the question of the money. Prosecutors allege that donations from 
 
 It would be easy to dismiss everyone who climbed that hill as gullible. That would be unfair, and it would not be accurate history.
 
-The pilgrims at Trevignano were overwhelmingly ordinary Catholics. They prayed the Rosary. Many went to confession. Some spoke of conversions, renewed faith and reconciliation in their families. Those experiences were real to the people who had them, and the Church has never said that prayer offered in good faith is wasted.
+Most of the pilgrims at Trevignano were ordinary Catholics who came to pray the Rosary. Whatever was happening on the hill, their prayer was real, and the Church has never said that prayer offered in good faith is wasted.
 
-Supporters made several arguments against the verdict.
+Those who defended Gisella had arguments they could make.
 
-First, they pointed out that the most famous accusation, the pig's blood, turned out to be false. If critics could be so wrong about that, they asked, why trust the rest of the case against Gisella?
+First, they could point out that the most famous accusation, the pig's blood, turned out to be false. If critics could be so wrong about that, they asked, why trust the rest of the case against Gisella?
 
-Second, they argued that a past bankruptcy and a change of name proved nothing about her spiritual life. On that narrow point they had a case.
+Second, they could argue that a past bankruptcy and a change of name proved nothing about her spiritual life. On that narrow point they had a case.
 
-Third, they noted that a criminal investigation is not a conviction. Gisella herself, when she learned she would face trial, said she welcomed it as a necessary step to clarify every aspect of the case in the proper place. She has continued to present herself as a woman who has nothing to hide.
+Third, a criminal investigation is not a conviction. When Gisella learned she would face trial, she responded calmly, calling it an important step toward clarifying every aspect of the case in the proper place.
 
-Finally, some supporters argued that the commission had moved too fast. Nine months, they said, was not enough to judge an apparition. Lourdes and Fatima took years.
+Finally, they could argue that the commission had moved too fast. The Church took years to judge Lourdes and Fatima.
 
 These arguments explain why devotion survived the decree.
 
@@ -257,7 +257,7 @@ On the hill above the lake, the crowds that once filled the field on the third o
 
 ### The Woman, the Statue, and the Mother
 
-Go back to where this story began: a souvenir shop in Medjugorje, and a small statue bought for a few euros.
+Go back to where this story began: a pilgrim in Medjugorje, and a small statue carried home to Italy.
 
 What happened next, according to the historical record, is this. A woman with a new name and a troubled past said the statue wept blood. She said the Virgin Mary spoke to her in a field. Hundreds believed her and gave their prayers, their time and in some cases their money. The Church investigated and found testimony that was incomplete, contradictory and self-referential, and messages that did not bear the marks of heaven. It declared the events not supernatural, and Rome confirmed that judgment. Then a forensic geneticist examined the blood and found only one DNA profile: the visionary's own.
 
@@ -269,7 +269,7 @@ Nor does the verdict condemn the pilgrims. A Rosary prayed sincerely in a field 
 
 The lesson of Trevignano is an old one. Real devotion to the Mother of God does not depend on a bleeding statue, a hidden prophecy or a monthly appointment on a hill. Catholic tradition holds that she points away from herself, to her Son.
 
-The bishop's decree said nothing more about the statue from Medjugorje than it needed to. It said the events were not supernatural.
+Today the field above Lake Bracciano is quiet, and the statue that began it all says nothing. The Church spoke once, and Rome confirmed it. Whatever the courts decide about the blood, the people who climbed that hill to find the Mother of God did not need a weeping statue to reach her. They never had.
 
 ---
 
