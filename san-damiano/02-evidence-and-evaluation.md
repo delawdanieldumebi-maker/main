@@ -30,15 +30,19 @@ Companion to `01-script.md`. Nothing here is narration.
 | S14 | 2024 Vatican letter on Montichiari: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240705_lettera-devozione-mariarosamistica_en.html | Primary |
 | S15 | University of Florida extension on autumn blossom: https://nwdistrict.ifas.ufl.edu/hort/2021/11/04/why-are-some-spring-flowering-fruit-trees-blooming-in-fall/ | Horticulture, read as a search summary only |
 | S16 | Catholic-Hierarchy, Manfredini: https://catholic-hierarchy.org/bishop/bmanfr.html | Reference, read as a search summary only |
-| S17 | Posts signed "joachim bouflet", August 2007, same thread as S1: https://docteurangelique.forumactif.com/t4655p75-san-damiano | Forum post, authorship unconfirmed |
+| S17 | Posts signed "joachim bouflet", August 2007, same thread as S1: https://docteurangelique.forumactif.com/t4655p75-san-damiano | Forum post, authorship unconfirmed; not used in the script |
 | S18 | La Nuova Bussola Quotidiana, 2026, quoting Laurentin's October 1993 article in *Stella Maris*: https://lanuovabq.it/it/madonna-delle-rose-limportante-contributo-di-laurentin | Sympathetic journalism |
-| S19 | UPI dispatch, November 4, 1981, on the Pope declining the estate (upi.com archive) | Contemporary press, read as a search summary only |
+| S19 | UPI dispatch, November 4, 1981, on the Pope declining the estate (https://www.upi.com/Archives/1981/11/04/Pope-John-Paul-II-has-refused-to-be-heir/7426373698000/) | Contemporary press, read as a search summary only |
 | S20 | Éditions du Parvis, extracts from Fr Flichy, *L'Église et ses prophètes* (parvis.ch) | Sympathetic secondary |
-| S21 | Giovanni Siena, *Voici l'heure des anges* (1976), quoted in the same forum thread: https://docteurangelique.forumactif.com/t4655p25-san-damiano | Second-hand quotation |
+| S21 | Giovanni Siena, *Voici l'heure des anges* (1976), quoted in the same forum thread: https://docteurangelique.forumactif.com/t4655p25-san-damiano | Second-hand quotation; not used in the script |
 | S22 | *Libertà*, October 18, 2022, on San Damiano water in a Piacenza basilica | Local press |
 | S23 | Bishop Ambrosio's letter, October 5, 2017: https://diocesipiacenzabobbio.org/wp-content/uploads/2017/10/IMD11A2.pdf | Primary, official |
 | S24 | Diocesan note, July 2, 2026: https://diocesipiacenzabobbio.org/fraternita-sacerdotale-san-pio-x-nota-espilcativa/ and *Libertà*: https://www.liberta.it/news/attualita/lefebviani-a-san-damiano-la-diocesi-avverte-i-loro-sacramenti-non-sono-validi/108114 | Primary, official, and local press |
 | S25 | Devotional account of the will and the acquittal: https://gpcentofanti.wordpress.com/2018/02/18/madonna-miracolosa-delle-rose-figlioli-vi-aamo-tanto-apparizioni-e-messaggi-a-san-damiano-quinta-parte/ | Devotional |
+| S26 | Devotees' French collection of the messages: https://lalumierededieu.eklablog.com/san-damiano-message-du-dimanche-1er-juin-1969-p974188 | Devotional transcription |
+| S27 | Joachim Bouflet, doctoral thesis, Bordeaux 3, 2014: https://theses.hal.science/tel-01424158 | Academic |
+| S28 | French Wikipedia, Joachim Bouflet, citing *Famille chrétienne* (2020) and *La Vie* (2025): https://fr.wikipedia.org/wiki/Joachim_Bouflet | Reference; the cited articles were not opened |
+| S29 | Forum discussion of a filmed interview with Bouflet, 2017: https://viens-seigneur-jesus.forumactif.com/t29204-joachim-bouflet-raconte-sa-rencontre-avec-le-padre-pio-et-les-faussaires-de-dieu | Second-hand |
 
 ### Main claims
 
@@ -69,28 +73,32 @@ Companion to `01-script.md`. Nothing here is narration.
 
 | # | Question | Result | What the script now says | Where |
 |---|---|---|---|---|
-| 1 | Did Rosa obey? | **Contested.** Manfredini says no (1970) [S3], and later notices repeat the charge [S1, S17]. Her supporters say yes [S7, S9]; Laurentin wrote in 1993 that everyone testified to her obedience [S18]. | Both sides, then that nothing we found settles it | Stages 11, 12 |
+| 1 | Did Rosa obey? | **Contested.** Manfredini says no (1970) [S3], and the 1980 notice charges the pilgrims and visiting priests with disobedience, without naming her [S1]. Her supporters say yes [S7, S9]; Laurentin wrote in 1993 that everyone testified to her obedience [S18]. | Both sides, then that nothing we found settles it | Stages 11, 12 |
 | 2 | When was she told to stop at the tree? | **Settled: February 1968**, the date of the bishop's own notice [S4]. The House of Mary chronology says September 2, 1968 [S2]. | The February order, and the chronology that keeps her there until September | Stages 10 to 12 |
 | 3 | When was the estate refused? | **By early November 1981.** Wire reports of November 4 (UPI) and 5 (AP) [S19, S6]. *La Croix* later wrote 1982 [S4]; the 1981 wires outweigh it. | "Within two months" of her death on September 5, 1981 | Stage 12 |
-| 4 | What were the "contrary proofs"? | **Still unpublished as a list.** Bouflet gives doctrinal examples [S17]. Malchiodi's November 1968 note to the Vatican is reportedly printed in full in a book on the case [S20]. | The gap, the 1968 note, and one example from Bouflet | Stage 13 |
-| 5 | Did Padre Pio support it? | **Contested.** For: Pellacani [S9], and a companion's statement to Laurentin that Rosa visited him [S18]. Against: Giovanni Siena [S21] and Bouflet [S17]. | Pellacani against Siena, and no text in his own hand | Stage 13 |
+| 4 | What were the "contrary proofs"? | **Still unpublished as a list.** Malchiodi's November 1968 note to the Vatican is reportedly printed in full in a book on the case [S20]. | The gap, the 1968 note, and Charrière's documented objection | Stage 13 |
+| 5 | Did Padre Pio support it? | **Contested.** For: Pellacani [S9], and a companion's statement to Laurentin that Rosa visited him [S18]. Against: Bouflet, who says Padre Pio told him so in 1968 [S28, S29]. | Pellacani against Bouflet, and no text in his own hand | Stage 13 |
 | 6 | Did John Paul II open the door? | **Claimed, not documented** [S6, S8, S20]. S20 itself says he "is said to have" asked for the file to be dusted off. | Attributed to sympathetic writers, with no proof found | Stage 15 |
 | 7 | How long did the tree flower? | **Accounts differ.** Seventeen days [S2, S9, S20] or about three weeks [S5, S6, S7]. | Both figures | Stage 5 |
 | 8 | What happened on May 3 and 4, 1980? | **No account found** in English, French or Italian searches. | That we have the order but not the scene | Stage 11 |
 | 9 | What is the position now? | **The negative judgment stands.** No ruling on the apparitions later than the 2005 letter was found. *Libertà* still called them unrecognised in 2022 [S22]. The diocese's 2017 and 2026 statements on San Damiano concern the Society of Saint Pius X, not the apparitions [S23, S24]. | No later ruling found; the July 2026 warning | Stages 14, 15 |
 
-### Limits of the new evidence
+### The four weak sources, after a third round of checking
 
-1. **Bouflet [S17]** is a forum post signed with his name. We have not confirmed that he wrote it. French Wikipedia separately says he spent months at San Damiano and observed the inquiry. The message he quotes (June 1, 1969) appears in a shorter form, without those words, in the House of Mary collection.
-2. **Siena [S21]** is quoted by a forum member from the French book *Voici l'heure des anges* (1976). We have not seen the book.
-3. **UPI [S19]** blocked our access. We read it only as a search summary.
-4. **S20 has dating slips** (it credits Malchiodi with a 1970 notice that was Manfredini's), so its claim that he closed the church in 1968 is left out.
+| # | Source | Result | What changed in the script |
+|---|---|---|---|
+| 1 | Bouflet forum post [S17] | **Removed.** The full text of the June 1, 1969 message, as published by devotees [S26], does not contain the "all alone" line the post quotes. It is not in any of the 58 messages from 1969 on that site either. His 2014 doctoral thesis [S27] mentions San Damiano only in passing and gives no list of contrary proofs. | The paragraph is gone. In its place: Charrière's objection, which is documented [S4]. The message he answered is confirmed in the devotees' own collection (November 9, 1969) [S26]. |
+| 2 | Siena quotation [S21] | **Removed.** The book is real (Italian edition 1959, later French editions), but we could not find the passage in any text we could open. The 1976 date also sits oddly with the quotation, which speaks of Padre Pio, who died in 1968, as living. | Replaced by Bouflet's own claim that Padre Pio called San Damiano the devil's work. French Wikipedia reports it, citing *Famille chrétienne* and *La Vie* [S28], and a listener who disagrees with him reports hearing him say it in a filmed interview [S29]. This confirms that Bouflet says it, not that Padre Pio did. |
+| 3 | UPI, November 4, 1981 [S19] | **Confirmed as far as possible.** The article exists at a known address, and three separate searches returned matching passages. An AP dispatch of November 5 is cited independently [S6]. The page itself still refuses our access. | Kept, with one new detail: Bishop Manfredini, holding power of attorney, delivered the refusal. |
+| 4 | 1968 church closure [S20] | **Not confirmed, still left out.** Only S20 mentions it. S20's dating error is confirmed: the November 1, 1970 notice is Manfredini's own [S3]. | No change. The script mentions only the 1977 and 1980 closure orders, both documented [S4]. |
+
+**Also corrected:** point four of the 1980 notice closes the church on May 3 and 4 *and on any later day the authorities judge necessary* [S1, S4]. The script had left out the second half.
 
 ### Check before publishing
 
 1. Ask the Piacenza-Bobbio diocese for a scan of the 1980 notice and its current position.
 2. Find a court record or newspaper report of the clearance. Two accounts now support it, but both are sympathetic to Rosa. *Libertà*, late January 1983, is the place to look.
-3. Confirm with Joachim Bouflet that the forum post is his, or cut that paragraph of Stage 13. The script works without it.
+3. Open the UPI link in a browser and save a copy. Watch the Bouflet interview, or check his book *Faussaires de Dieu*, for his exact words on Padre Pio and San Damiano.
 4. Clear rights for archival photographs and footage. The visual cues are suggestions; no material has been sourced.
 
 ## PART 5: RETENTION EVALUATION
@@ -120,6 +128,6 @@ These are editorial self-scores of the finished text, not predictions of audienc
 ### Remaining weaknesses
 
 1. Stage 9 reads six points in a row. It needs strong on-screen text and tight editing.
-2. Many people are named, including three scholars or witnesses added in this revision. Use captions for each.
+2. Many people are named, including two scholars added in revision. Use captions for each.
 3. Stage 13 is now the longest stage and has little to show on screen. Put each item of evidence on screen as it is weighed.
 4. Stage 14 is the likeliest drop-off point. If the edit runs long, trim the 1978 and 2024 rules first.

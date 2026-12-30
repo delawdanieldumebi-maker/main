@@ -178,7 +178,7 @@ Two. No act of worship tied to those presumed apparitions may be legitimately pr
 
 Three. Those who spread the publications, who organise pilgrimages, or who come to San Damiano out of devotion are "in open disobedience to the Church."
 
-Four. On the third and fourth of May, the parish church will stay closed. Parishioners will be given Mass another way.
+Four. On the third and fourth of May, and on any later day the authorities judge necessary, the parish church will stay closed. Parishioners will be given Mass another way.
 
 Five. Visiting priests may not celebrate Mass, and those who dare to are to be suspended. And priests and religious bound for San Damiano are to be refused Holy Communion.
 
@@ -256,7 +256,9 @@ Rosa Quattrini died on September 5th, 1981, having received the last rites. The 
 
 Then her will was read. Everything held in her name, the land and the offerings, was estimated at around five billion lire. She had left it to the Pope.
 
-Within two months, the Holy See refused it. A follower's account says Rome could not take on the conditions she attached, and had also weighed the position of the bishop.
+Within two months, the Holy See refused it. A news agency report from that November says who delivered the answer: Bishop Manfredini himself, empowered to speak for the Pope.
+
+A follower's account says Rome could not take on the conditions she attached, and had also weighed the position of the bishop.
 
 But the accusation of fraud was tested. On December 7th, 1982, according to a history sympathetic to her, the authorities in Piacenza concluded that the charges against her and the others were unfounded. A second account says the full acquittal was announced the following January.
 
@@ -274,7 +276,7 @@ So let's put it on the table, piece by piece.
 
 The tree. The reports of blossom broadly agree, and we have no reason to think people imagined it. But horticulturists know that fruit trees can flower in autumn. That doesn't explain the timing Rosa claimed. It does mean that the flowers alone can't prove it.
 
-Padre Pio. Don Pellacani testified that the friar confirmed the apparitions to him. But Giovanni Siena, a friend of Padre Pio who wrote about him, is quoted saying the reverse: even the stones knew how opposed he was to those pilgrimages. They can't both be right, and we found nothing in Padre Pio's own hand.
+Padre Pio. Don Pellacani testified that the friar confirmed the apparitions to him. But the French historian Joachim Bouflet, who met Padre Pio in August 1968, says the friar told him the reverse: that San Damiano was the devil's work. They can't both be right, and we found nothing in Padre Pio's own hand.
 
 The messages. No complete edition has been published, and the last eleven years remain largely unseen. Nobody outside can fully weigh them.
 
@@ -284,9 +286,9 @@ Rosa herself. The Swiss cardinal Charles Journet did not think San Damiano was a
 
 And the bishops, with their "many" contrary proofs? The notices we read never list them. In November 1968, Malchiodi did send the Vatican a seven-page case against San Damiano. It is reportedly printed in a book we have not been able to consult.
 
-In an online post signed with his name, the French historian Joachim Bouflet says he sat in on sessions of the inquiry. The trouble he points to is doctrine. He quotes a message saying God wanted to see what people could do "all alone." In the Gospel, Christ says, "Without me you can do nothing."
+The clearest reasoned objection we did find came from Switzerland, not Piacenza: Bishop Charrière, answering that message about Communion.
 
-That is one man's example, not the diocese's list. You can accept the verdict, and wish the people on those coaches had been shown the reasons.
+So you can accept the verdict, and wish the people on those coaches had been shown the reasons.
 
 #### Stage 14: The larger context
 
