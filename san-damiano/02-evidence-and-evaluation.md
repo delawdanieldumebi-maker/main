@@ -30,6 +30,15 @@ Companion to `01-script.md`. Nothing here is narration.
 | S14 | 2024 Vatican letter on Montichiari: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240705_lettera-devozione-mariarosamistica_en.html | Primary |
 | S15 | University of Florida extension on autumn blossom: https://nwdistrict.ifas.ufl.edu/hort/2021/11/04/why-are-some-spring-flowering-fruit-trees-blooming-in-fall/ | Horticulture, read as a search summary only |
 | S16 | Catholic-Hierarchy, Manfredini: https://catholic-hierarchy.org/bishop/bmanfr.html | Reference, read as a search summary only |
+| S17 | Posts signed "joachim bouflet", August 2007, same thread as S1: https://docteurangelique.forumactif.com/t4655p75-san-damiano | Forum post, authorship unconfirmed |
+| S18 | La Nuova Bussola Quotidiana, 2026, quoting Laurentin's October 1993 article in *Stella Maris*: https://lanuovabq.it/it/madonna-delle-rose-limportante-contributo-di-laurentin | Sympathetic journalism |
+| S19 | UPI dispatch, November 4, 1981, on the Pope declining the estate (upi.com archive) | Contemporary press, read as a search summary only |
+| S20 | Éditions du Parvis, extracts from Fr Flichy, *L'Église et ses prophètes* (parvis.ch) | Sympathetic secondary |
+| S21 | Giovanni Siena, *Voici l'heure des anges* (1976), quoted in the same forum thread: https://docteurangelique.forumactif.com/t4655p25-san-damiano | Second-hand quotation |
+| S22 | *Libertà*, October 18, 2022, on San Damiano water in a Piacenza basilica | Local press |
+| S23 | Bishop Ambrosio's letter, October 5, 2017: https://diocesipiacenzabobbio.org/wp-content/uploads/2017/10/IMD11A2.pdf | Primary, official |
+| S24 | Diocesan note, July 2, 2026: https://diocesipiacenzabobbio.org/fraternita-sacerdotale-san-pio-x-nota-espilcativa/ and *Libertà*: https://www.liberta.it/news/attualita/lefebviani-a-san-damiano-la-diocesi-avverte-i-loro-sacramenti-non-sono-validi/108114 | Primary, official, and local press |
+| S25 | Devotional account of the will and the acquittal: https://gpcentofanti.wordpress.com/2018/02/18/madonna-miracolosa-delle-rose-figlioli-vi-aamo-tanto-apparizioni-e-messaggi-a-san-damiano-quinta-parte/ | Devotional |
 
 ### Main claims
 
@@ -48,30 +57,41 @@ Companion to `01-script.md`. Nothing here is narration.
 | 11 | "They will put me in prison" | Unverified tradition; date first printed not established | S2, S7 |
 | 12 | 60,000 pilgrims a year; 15,000 on November 28, 1971 | Reported; original police figure not seen | S7 |
 | 13 | More than 60 coaches on December 8, 1978; seizure on December 13 | Contemporary report (*L'Osservatore della Domenica*) | S4 |
-| 14 | Charges found baseless on December 7, 1982 | Reported by one sympathetic account | S6 |
-| 15 | Will in favour of the Pope, about 5 billion lire, refused | Contemporary press | S4, S6 |
+| 14 | Charges found baseless on December 7, 1982 | Reported by a sympathetic history; a devotional account adds a public announcement of full acquittal on January 29, 1983 | S6, S25 |
+| 15 | Will in favour of the Pope, about 5 billion lire, refused by early November 1981 | Contemporary press; the reasons come from S25 | S4, S6, S19, S25 |
 | 16 | 1986: same verdict, visiting priests still barred | Official position | S4 |
 | 17 | 2005: the diocese said the 1980 text was confirmed | Letter published by the recipient's family | S1 |
 | 18 | Priest assigned, daily Mass, visiting priests admitted; sacraments in the parish church | Reported by several outlets | S5, S6, S8 |
 | 19 | The statue facing the parish church | Devotional story | S8 |
+| 20 | Diocese warned Catholics off the Society of Saint Pius X's services at San Damiano, July 2026 | Official position | S24 |
 
-### Disputed or unresolved
+### The nine open questions, after a second round of checking
 
-1. **Did Rosa obey?** Supporters say yes [S7, S9]. Manfredini said in November 1970 that she had disobeyed in substance [S3]. The loudspeaker detail comes from an account that defends her [S6].
-2. **When was she told to leave the tree?** February 1968 [S9] or September 1968 [S2]. The script gives no date.
-3. **When was the estate refused?** 1981 according to an AP dispatch cited in S6; 1982 according to *La Croix* [S4]. The script gives no date.
-4. **What were the "contrary proofs"?** Not set out in any notice we read. The inquiry file and the 1968 report were not found.
-5. **Padre Pio's support.** It rests on testimony from people favourable to the apparitions. Nothing written by him was found.
-6. **John Paul II's role.** Sympathetic writers credit him with the pastoral opening [S6, S8]. No document was found, so it is left out of the script.
-7. **How long the tree flowered.** Seventeen days or three weeks, depending on the account.
-8. **What happened on May 3 and 4, 1980.** No report of the day itself was found. The script claims only that the closure was ordered.
-9. **Current position.** No decision later than the 2005 confirmation was found. The current diocesan arrangements were not confirmed with the diocese.
+| # | Question | Result | What the script now says | Where |
+|---|---|---|---|---|
+| 1 | Did Rosa obey? | **Contested.** Manfredini says no (1970) [S3], and later notices repeat the charge [S1, S17]. Her supporters say yes [S7, S9]; Laurentin wrote in 1993 that everyone testified to her obedience [S18]. | Both sides, then that nothing we found settles it | Stages 11, 12 |
+| 2 | When was she told to stop at the tree? | **Settled: February 1968**, the date of the bishop's own notice [S4]. The House of Mary chronology says September 2, 1968 [S2]. | The February order, and the chronology that keeps her there until September | Stages 10 to 12 |
+| 3 | When was the estate refused? | **By early November 1981.** Wire reports of November 4 (UPI) and 5 (AP) [S19, S6]. *La Croix* later wrote 1982 [S4]; the 1981 wires outweigh it. | "Within two months" of her death on September 5, 1981 | Stage 12 |
+| 4 | What were the "contrary proofs"? | **Still unpublished as a list.** Bouflet gives doctrinal examples [S17]. Malchiodi's November 1968 note to the Vatican is reportedly printed in full in a book on the case [S20]. | The gap, the 1968 note, and one example from Bouflet | Stage 13 |
+| 5 | Did Padre Pio support it? | **Contested.** For: Pellacani [S9], and a companion's statement to Laurentin that Rosa visited him [S18]. Against: Giovanni Siena [S21] and Bouflet [S17]. | Pellacani against Siena, and no text in his own hand | Stage 13 |
+| 6 | Did John Paul II open the door? | **Claimed, not documented** [S6, S8, S20]. S20 itself says he "is said to have" asked for the file to be dusted off. | Attributed to sympathetic writers, with no proof found | Stage 15 |
+| 7 | How long did the tree flower? | **Accounts differ.** Seventeen days [S2, S9, S20] or about three weeks [S5, S6, S7]. | Both figures | Stage 5 |
+| 8 | What happened on May 3 and 4, 1980? | **No account found** in English, French or Italian searches. | That we have the order but not the scene | Stage 11 |
+| 9 | What is the position now? | **The negative judgment stands.** No ruling on the apparitions later than the 2005 letter was found. *Libertà* still called them unrecognised in 2022 [S22]. The diocese's 2017 and 2026 statements on San Damiano concern the Society of Saint Pius X, not the apparitions [S23, S24]. | No later ruling found; the July 2026 warning | Stages 14, 15 |
+
+### Limits of the new evidence
+
+1. **Bouflet [S17]** is a forum post signed with his name. We have not confirmed that he wrote it. French Wikipedia separately says he spent months at San Damiano and observed the inquiry. The message he quotes (June 1, 1969) appears in a shorter form, without those words, in the House of Mary collection.
+2. **Siena [S21]** is quoted by a forum member from the French book *Voici l'heure des anges* (1976). We have not seen the book.
+3. **UPI [S19]** blocked our access. We read it only as a search summary.
+4. **S20 has dating slips** (it credits Malchiodi with a 1970 notice that was Manfredini's), so its claim that he closed the church in 1968 is left out.
 
 ### Check before publishing
 
 1. Ask the Piacenza-Bobbio diocese for a scan of the 1980 notice and its current position.
-2. Find a second source for the 1982 clearance. The Piacenza newspaper *Libertà* is the likeliest place. It is the script's strongest emotional beat and rests on one account.
-3. Clear rights for archival photographs and footage. The visual cues are suggestions; no material has been sourced.
+2. Find a court record or newspaper report of the clearance. Two accounts now support it, but both are sympathetic to Rosa. *Libertà*, late January 1983, is the place to look.
+3. Confirm with Joachim Bouflet that the forum post is his, or cut that paragraph of Stage 13. The script works without it.
+4. Clear rights for archival photographs and footage. The visual cues are suggestions; no material has been sourced.
 
 ## PART 5: RETENTION EVALUATION
 
@@ -82,7 +102,7 @@ These are editorial self-scores of the finished text, not predictions of audienc
 | Narrative tension | 9.3 | The locked door and the missing element stay open until Stages 9 and 15 |
 | Emotional engagement | 9.2 | The prison line returns twice, and the clearance comes after her death |
 | Story progression | 9.3 | Each stage changes what the previous one meant |
-| Narrative pacing | 9.0 | Stages 4 and 9 are dense, with little visual movement |
+| Narrative pacing | 9.0 | Stages 9 and 13 are dense, with little visual movement |
 | Information delivery | 9.2 | Gaps are admitted on air |
 | Transitions and open loops | 9.2 | Most stages end on a question or a consequence |
 | Mid-video retention | 9.0 | The seizure, the six points and the 1965 reversal fall in the middle third |
@@ -94,11 +114,12 @@ These are editorial self-scores of the finished text, not predictions of audienc
 1. The 1980 notice gives no reasons for its verdict (Stage 9).
 2. The rejection was years old, and began as "not proven" (Stage 10).
 3. An account defending Rosa complicates the claim that she obeyed (Stage 12).
-4. She was cleared of fraud after her death, and the Pope was her heir (Stage 12).
+4. The Pope was her heir and refused; she was then cleared of fraud after her death (Stage 12).
 5. The verdict never changed, but the locked church became the pilgrims' church (Stage 15).
 
 ### Remaining weaknesses
 
 1. Stage 9 reads six points in a row. It needs strong on-screen text and tight editing.
-2. Four bishops and a cardinal are named. Use captions for each.
-3. Stage 14 is the likeliest drop-off point. If the edit runs long, cut the Society of Saint Pius X paragraph and the line after it first.
+2. Many people are named, including three scholars or witnesses added in this revision. Use captions for each.
+3. Stage 13 is now the longest stage and has little to show on screen. Put each item of evidence on screen as it is weighed.
+4. Stage 14 is the likeliest drop-off point. If the edit runs long, trim the 1978 and 2024 rules first.
