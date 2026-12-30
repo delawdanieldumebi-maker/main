@@ -2,6 +2,8 @@
 
 For the project **Capcut + Claude 2**. Times are measured from `voiceover-clean.mp3` in the kit (23:20). They will not match the original recording.
 
+The finished cut with your pictures follows `05-picture-list.md`, which gives the start time of every picture.
+
 ## 1. Fix before you edit
 
 1. **Already cut from `voiceover-clean.mp3`:** "And the woman he would have to judge was a farmer's neighbour nobody in Rome was watching." It is unsupported and was added in error during the last rewrite. The scene now ends on "…was Umberto Malchiodi."
