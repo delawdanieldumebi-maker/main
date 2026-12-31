@@ -4,6 +4,8 @@ Product: *Marian Apparitions: What Did the Church Actually Rule?*
 Audience: US men and women, 35-65+
 Research used: 145 viewer comments from 83 people on six videos, view counts for those videos (31 December 2026), and the Google Trends screenshots
 
+> **Correction, 31 December 2026:** a later check found that [Miracle Hunter](https://miraclehunter.com/marian_apparitions) already offers a free apparition directory with official Church statements. This lowers Product-Audience Fit from 6 to 4 and the total from **28 to 26/60**. The free 10-case lookup suggested below is no longer recommended. See `SCRIPTORIUM_PRODUCT_RECOMMENDATIONS.md` for the replacement.
+
 ---
 
 ## 1. Score
