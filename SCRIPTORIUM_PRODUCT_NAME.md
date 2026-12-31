@@ -103,9 +103,8 @@ The plural "marian apparitions" wins clearly here too. No US figure was availabl
 
 ---
 
-## 7. Two names are on file
+## 7. Decision
 
-`SCRIPTORIUM_PRODUCT_RECOMMENDATIONS.md` currently calls this product *Is It Really Mary?* That name is catchier and closer to the reader's own question, but its title contains none of the measured phrases. Its subtitle does include "Marian Apparitions".
+**Final name, confirmed 31 December 2026: *The Marian Apparitions Kit*.**
 
-**For search, use *The Marian Apparitions Kit*.** *Is It Really Mary?* works better as a video title or sales page headline, where curiosity matters more. Its own search interest was not measured.
-
+*Is It Really Mary?* was also considered. It remains available as a video title or sales page headline. Its search interest was not measured.
