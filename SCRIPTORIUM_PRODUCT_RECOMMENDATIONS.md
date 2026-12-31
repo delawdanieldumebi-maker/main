@@ -2,13 +2,15 @@
 
 Based on 145 comments from 83 viewers on six videos, video views, Google Trends screenshots, and one competitor check (31 December 2026).
 
-**Competitor found:** [Miracle Hunter](https://miraclehunter.com/marian_apparitions) already offers a free apparition directory sorted by status, a page of [official Church statements](https://miraclehunter.com/marian_apparitions/statements/index.html), and a discernment section. **A plain status lookup should not be the product or the free sample.** Scores below reflect this. No other competitors were checked.
+**Competitor found:** [Miracle Hunter](https://miraclehunter.com/marian_apparitions) already offers a free apparition directory sorted by status, a page of [official Church statements](https://miraclehunter.com/marian_apparitions/statements/index.html), and a discernment section. **A plain status lookup should not be the product or the free sample.** Scores below reflect this. 
+
+**Second competitor, found during the name check:** the [Marian Apparitions Discernment Guide for Converts & Curious Christians](https://www.abebooks.com/9798254581048/Marian-Apparitions-Discernment-Guide-Converts/plp) already sells a step-by-step checklist with red flags. The checklist alone is therefore not unique. The clearest remaining difference is practical guidance on what a Catholic can still do. This is not a full competitor review.
 
 ---
 
 ## 1. The answer
 
-**Best product to pursue: *The Catholic Apparition Kit*, 31/60, built around practical guidance and discernment tools rather than a directory.**
+**Best product to pursue: *Is It Really Mary?* (previously *The Catholic Apparition Kit*), 30/60, built around practical guidance and discernment tools rather than a directory.**
 
 **No product idea in this research has proven "very high demand" or earns a very high rating.** Six ideas are ranked below on the same four categories used before. The best is promising enough to test, not to build in full. Giving any of them 50+ would mean inventing evidence.
 
@@ -18,11 +20,11 @@ Based on 145 comments from 83 viewers on six videos, video views, Google Trends 
 
 | Rank | Product | Audience Demand /15 | Search & Content /15 | Reach /15 | Fit /15 | Total /60 |
 |---|---|---|---|---|---|---|
-| 1 | The Catholic Apparition Kit | 9 | 9 | 6 | 7 | **31** |
+| 1 | Is It Really Mary? | 9 | 9 | 6 | 6 | **30** |
 | 2 | Can I Still...? Apparition Status Lookup | 8 | 9 | 6 | 4 | **27** |
 | 3 | *What Did the Church Actually Rule?* (scored 28 before the competitor check) | 7 | 9 | 6 | 4 | **26** |
-| 4 | True or False? Discernment Workbook | 7 | 4 | 6 | 7 | **24** |
-| 5 | Mary Questions, Answered (reply cards) | 6 | 3 | 6 | 7 | **22** |
+| 4= | True or False? Discernment Workbook | 7 | 4 | 6 | 5 | **22** |
+| 4= | Mary Questions, Answered (reply cards) | 6 | 3 | 6 | 7 | **22** |
 | 6 | SSPX and Rome explainer | 4 | 5 | 4 | 4 | **17** |
 
 Scores are my judgment. Treat gaps of two or three points as close to a tie. All six lose points for the same reasons: no proof anyone pays, an unconfirmed US 35-65+ audience, and reach that rests on one video.
@@ -31,9 +33,9 @@ Scores are my judgment. Treat gaps of two or three points as close to a tie. All
 
 ## 3. The recommended product
 
-### *The Catholic Apparition Kit*
+### *Is It Really Mary?*
 
-**Subtitle:** *What happened, what the Church decided, and what you can still do*
+**Subtitle:** *A Catholic Kit for Marian Apparitions: What the Church Decided and What You Can Still Do*
 
 **Promise:** "Know how to judge any apparition claim, and what you may still visit, pray or keep."
 
@@ -77,7 +79,7 @@ Scores are my judgment. Treat gaps of two or three points as close to a tie. All
 **3. *What Did the Church Actually Rule?* (26)**
 Your current idea. It is absorbed into the kit, which is stronger because it adds the practical answer: what do I do now?
 
-**4. True or False? Discernment Workbook (24)**
+**4. True or False? Discernment Workbook (22)**
 It has the most-liked theme (48 likes), but only 10 people raised it and no visible search asks for it. It leads the kit rather than standing alone.
 
 **5. Mary Questions, Answered (22)**
