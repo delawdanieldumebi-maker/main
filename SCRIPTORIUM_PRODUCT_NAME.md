@@ -6,7 +6,7 @@ Source: live Google Trends data, United States, Web Search, past 5 years and pas
 
 ## 1. The name
 
-# The Marian Apparitions
+# The Marian Apparitions Kit
 ### A Catholic Guide to Spiritual Discernment
 
 **Replaces:** *The Catholic Apparition Kit*
@@ -14,7 +14,7 @@ Source: live Google Trends data, United States, Web Search, past 5 years and pas
 **Why**
 
 1. **"Marian apparitions" is the strongest phrase that says exactly what the product is about.**
-2. **"Spiritual discernment" scores about 1.5 times higher** and describes what the guide teaches.
+2. **"Spiritual discernment" scores about 1.5 times higher** and describes what the kit teaches.
 3. **"Catholic apparitions" barely registers:** 1 against 25 for "marian apparitions" on the same 5-year chart. The old name was built on a phrase few people use.
 
 **Limit:** Google Trends shows relative interest, not search volume. It can show which phrase wins, not how many people search. "Marian apparitions" is a strong niche phrase, not a high-volume one: next to "our lady" and "virgin mary" it rounds to 0.
@@ -83,13 +83,13 @@ The plural "marian apparitions" wins clearly here too. No US figure was availabl
 
 ## 5. Ready-to-use wording
 
-1. **Product name:** The Marian Apparitions
+1. **Product name:** The Marian Apparitions Kit
 2. **Subtitle:** A Catholic Guide to Spiritual Discernment
 3. **Tagline:** What happened, what the Church decided, and what you can still do.
-4. **Sales page title:** The Marian Apparitions: A Catholic Guide to Spiritual Discernment
+4. **Sales page title:** The Marian Apparitions Kit: A Catholic Guide to Spiritual Discernment
 5. **Free sample:** Marian Apparitions: The One-Page Discernment Checklist
 6. **Video title:** Marian Apparitions: How to Tell True From False
-7. **Description:** "How should a Catholic judge Marian apparitions? This guide teaches spiritual discernment step by step, explains private revelation in plain English, and shows what the Church decided about apparitions of Mary such as Fatima, Naju and Garabandal."
+7. **Description:** "How should a Catholic judge Marian apparitions? This kit teaches spiritual discernment step by step, explains private revelation in plain English, and shows what the Church decided about apparitions of Mary such as Fatima, Naju and Garabandal."
 
 ---
 
@@ -99,14 +99,14 @@ The plural "marian apparitions" wins clearly here too. No US figure was availabl
 2. **A name does not create demand.** A better phrase helps the right people recognize the product. The product still needs the sign-up and pre-order tests.
 3. **Names are not trademark-cleared.** Check the USPTO database, Amazon and Etsy before printing or selling.
 4. Trends results are sampled, so repeat checks can differ slightly.
-5. **A similar book exists:** [Marian Apparitions Discernment Guide for Converts & Curious Christians](https://www.abebooks.com/9798254581048/Marian-Apparitions-Discernment-Guide-Converts/plp). A quick web search found no product named "The Marian Apparitions Kit". The final name, without "Kit", was not searched separately and sits closer to this book's title, so use a clearly different cover and your channel name on it.
+5. **A similar book exists:** [Marian Apparitions Discernment Guide for Converts & Curious Christians](https://www.abebooks.com/9798254581048/Marian-Apparitions-Discernment-Guide-Converts/plp). A quick web search found no product named "The Marian Apparitions Kit". Keep the word "Kit" and use a clearly different cover so the two are not confused.
 
 ---
 
 ## 7. Decision
 
-**Final name, chosen 31 December 2026: *The Marian Apparitions: A Catholic Guide to Spiritual Discernment*.**
+**Final name, chosen 31 December 2026: *The Marian Apparitions Kit: A Catholic Guide to Spiritual Discernment*.**
 
-It keeps both measured phrases, so the search reasoning above still applies. *The Marian Apparitions Kit* was the earlier version.
+The same name without "Kit" was considered. Both contain the same measured phrases, but "Kit" is easier to tell apart from the similar book and signals that practical tools are included.
 
 *Is It Really Mary?* was also considered. It remains available as a video title or sales page headline. Its search interest was not measured.
