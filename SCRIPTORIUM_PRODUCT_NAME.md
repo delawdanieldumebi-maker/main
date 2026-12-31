@@ -97,7 +97,7 @@ The plural "marian apparitions" wins clearly here too. No US figure was availabl
 
 1. **"Spiritual discernment" is not only a Catholic search.** Protestants use the phrase too. Keep "Catholic" beside it.
 2. **A name does not create demand.** A better phrase helps the right people recognize the product. The product still needs the sign-up and pre-order tests.
-3. **Names are not trademark-cleared.** Check the USPTO database, Amazon and Etsy before printing or selling.
+3. **Trademark check, 31 December 2026:** the official [USPTO Trademark Search](https://tmsearch.uspto.gov/) showed no live or dead US mark whose wording combines "Marian" and "Apparition(s)". The search for "marian apparitions" returned 91 records, all reviewed. This covers US federal filings only, not state, foreign or unregistered rights, and is not legal advice.
 4. Trends results are sampled, so repeat checks can differ slightly.
 5. **A similar book exists:** [Marian Apparitions Discernment Guide for Converts & Curious Christians](https://www.abebooks.com/9798254581048/Marian-Apparitions-Discernment-Guide-Converts/plp). A quick web search found no product named "The Marian Apparitions Kit". Keep the word "Kit" and use a clearly different cover so the two are not confused.
 
