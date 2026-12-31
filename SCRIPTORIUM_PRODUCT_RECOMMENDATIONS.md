@@ -10,7 +10,7 @@ Based on 145 comments from 83 viewers on six videos, video views, Google Trends 
 
 ## 1. The answer
 
-**Best product to pursue: *The Marian Apparitions Kit*, 30/60, built around practical guidance and discernment tools rather than a directory.**
+**Best product to pursue: *The Marian Apparitions*, 30/60, built around practical guidance and discernment tools rather than a directory.**
 
 **No product idea in this research has proven "very high demand" or earns a very high rating.** Six ideas are ranked below on the same four categories used before. The best is promising enough to test, not to build in full. Giving any of them 50+ would mean inventing evidence.
 
@@ -20,7 +20,7 @@ Based on 145 comments from 83 viewers on six videos, video views, Google Trends 
 
 | Rank | Product | Audience Demand /15 | Search & Content /15 | Reach /15 | Fit /15 | Total /60 |
 |---|---|---|---|---|---|---|
-| 1 | The Marian Apparitions Kit | 9 | 9 | 6 | 6 | **30** |
+| 1 | The Marian Apparitions | 9 | 9 | 6 | 6 | **30** |
 | 2 | Can I Still...? Apparition Status Lookup | 8 | 9 | 6 | 4 | **27** |
 | 3 | *What Did the Church Actually Rule?* (scored 28 before the competitor check) | 7 | 9 | 6 | 4 | **26** |
 | 4= | True or False? Discernment Workbook | 7 | 4 | 6 | 5 | **22** |
@@ -33,7 +33,7 @@ Scores are my judgment. Treat gaps of two or three points as close to a tie. All
 
 ## 3. The recommended product
 
-### *The Marian Apparitions Kit*
+### *The Marian Apparitions*
 
 **Subtitle:** *A Catholic Guide to Spiritual Discernment*
 
